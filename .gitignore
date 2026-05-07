@@ -15,6 +15,6 @@ __pycache__/
 plots/*.png
 
 # Data files
-.data/
+data/
 ..__pycache__
 ..__init__.py
